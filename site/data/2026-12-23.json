@@ -156,7 +156,7 @@
    "category": "Software",
    "source": "VectorWare (Firmenblog)",
    "title": "Rust-Code schlägt optimiertes CUDA",
-   "what": "Die Firma meldet, dass normaler Rust-Code für einen DNA-Sequenzvergleich auf fünf NVIDIA-Grafikchips 4 bis 18 % schneller ist als ein spezialisiertes CUDA-Programm.",
+   "what": "Die Firma meldet, dass normaler Rust-Code für einen Sequenzvergleich aus der Bioinformatik (Smith-Waterman) auf fünf NVIDIA-Grafikchips 4 bis 18 % schneller ist als ein spezialisiertes CUDA-Programm.",
    "why": "GPU-Programmierung könnte einfacher werden. Die Messungen stammen vom Anbieter selbst und sind nicht unabhängig geprüft.",
    "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/"
   },
