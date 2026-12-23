@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KI-Radar</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="theme-color" content="#0f161c">
+<meta name="claude:search" content="A daily German-language briefing on AI and engineering news. Readers see the top stories, early signals and unconfirmed reports with source links, and can switch between past days. Plain newspaper-style reading page.">
+<style>
+/* one reading column: date picker, top five, early signals, unconfirmed, short notes */
+:root{--bg:#f4f6f8;--card:#fff;--ink:#16212b;--mute:#5a6975;--line:#d7dee4;--accent:#0b6e8a;--warn:#8a5a00;
+--head:"IBM Plex Sans Condensed",system-ui,sans-serif;--body:"IBM Plex Sans",system-ui,sans-serif;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f161c;--card:#172129;--ink:#e3eaef;--mute:#94a4b0;--line:#2a3742;--accent:#5cc3de;--warn:#e0b25a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f161c;--card:#172129;--ink:#e3eaef;--mute:#94a4b0;--line:#2a3742;--accent:#5cc3de;--warn:#e0b25a;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--body)}
+main{max-width:44rem;margin:0 auto;padding:24px 16px 64px;display:flex;flex-direction:column;gap:16px}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px;border-bottom:3px solid var(--ink);padding-bottom:10px}
+h1,h2,h3{font-family:var(--head);line-height:1.2;margin:0;text-wrap:balance}
+h1{font-size:2.2rem}h2{font-size:1.35rem;margin-top:20px;color:var(--accent)}h3{font-size:1.1rem}
+select{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:6px;padding:6px 8px}
+article{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;overflow-wrap:anywhere}
+p{margin:0}.meta{font-size:.82rem;color:var(--mute)}.why{border-left:3px solid var(--accent);padding-left:10px}
+.warn{border-style:dashed;border-color:var(--warn)}.warn .meta{color:var(--warn)}
+a{color:var(--accent)}:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+</style></head><body><main>
+<header><h1>KI-Radar</h1><select id="day" aria-label="Ausgabe wählen"></select></header>
+<div id="out"><p>Ausgabe wird geladen …</p></div>
+</main>
+<script>
+const out=document.getElementById('out'),day=document.getElementById('day');
+const el=(t,text,cls)=>{const e=document.createElement(t);if(text)e.textContent=text;if(cls)e.className=cls;return e};
+const get=async p=>{const r=await fetch(p,{cache:'no-store'});if(!r.ok)throw new Error(p);return r.json()};
+function card(it,warn){
+  const a=el('article','',warn?'warn':'');
+  a.append(el('p',[warn?'Unbestätigt':'',it.category,it.source].filter(Boolean).join(' · '),'meta'),el('h3',it.title));
+  if(it.what)a.append(el('p',it.what));
+  if(it.why)a.append(el('p','Warum wichtig: '+it.why,'why'));
+  if(/^https?:\/\//.test(it.url)){const l=el('a','Original lesen');l.href=it.url;l.target='_blank';l.rel='noopener noreferrer';const p=el('p');p.append(l);a.append(p)}
+  return a;
+}
+async function show(d){
+  try{
+    const e=await get('data/'+d+'.json');
+    out.replaceChildren();out.style.cssText='display:flex;flex-direction:column;gap:16px';
+    if(e.intro)out.append(el('p',e.intro));
+    for(const [key,name,warn] of [['top','Die fünf wichtigsten'],['early','Früh dran'],['rumors','Unbestätigt',true],['notes','Kurz notiert']])
+      if(e[key]?.length){out.append(el('h2',name));e[key].forEach(i=>out.append(card(i,warn)))}
+    out.append(el('p',(e.failed?.length?'Heute nicht erreichbar: '+e.failed.join(', ')+'. ':'')+'Nicht abgedeckt: Reddit, X, LinkedIn, Instagram, TikTok.','meta'));
+  }catch{out.replaceChildren(el('p','Diese Ausgabe ließ sich nicht laden. Bitte die Seite neu laden.'))}
+}
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+get('data/index.json').then(days=>{
+  for(const d of days){const o=el('option',new Date(d+'T12:00').toLocaleDateString('de-DE',{weekday:'short',day:'numeric',month:'long',year:'numeric'}));o.value=d;day.append(o)}
+  day.onchange=()=>show(day.value);show(days[0]);
+}).catch(()=>out.replaceChildren(el('p','Noch keine Ausgabe vorhanden.')));
+</script></body></html>
