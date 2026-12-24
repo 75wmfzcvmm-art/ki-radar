@@ -13,7 +13,7 @@
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f161c;--card:#172129;--ink:#e3eaef;--mute:#94a4b0;--line:#2a3742;--accent:#5cc3de;--warn:#e0b25a;color-scheme:dark}}
 :root[data-theme="dark"]{--bg:#0f161c;--card:#172129;--ink:#e3eaef;--mute:#94a4b0;--line:#2a3742;--accent:#5cc3de;--warn:#e0b25a;color-scheme:dark}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--body)}
+body{overflow-x:hidden;margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--body)}
 main{max-width:44rem;margin:0 auto;padding:24px 16px 64px;display:flex;flex-direction:column;gap:16px}
 header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px;border-bottom:3px solid var(--ink);padding-bottom:10px}
 h1,h2,h3{font-family:var(--head);line-height:1.2;margin:0;text-wrap:balance}
@@ -26,11 +26,17 @@ nav{display:flex;gap:8px;flex-wrap:wrap}
 button{font:inherit;font-size:.9rem;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px;cursor:pointer}
 button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--bg)}
 .done h3,.done p{opacity:.5}.done h3{text-decoration:line-through}
+.swipe{touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none;position:relative;min-height:18rem}
+.swipe.fly,.swipe.back{transition:transform .2s ease,opacity .2s}
+.stamp{position:absolute;top:10px;right:12px;font:700 1.1rem var(--head);border:2px solid;border-radius:6px;padding:2px 10px;opacity:0;background:var(--card)}
+.big{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}.big button{font-size:1rem;padding:10px 20px}
+@media (prefers-reduced-motion:reduce){.swipe.fly,.swipe.back{transition:none}}
+[hidden]{display:none}
 .actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
 a{color:var(--accent)}:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 </style></head><body><main>
 <header><h1>KI-Radar</h1><select id="day" aria-label="Ausgabe wählen"></select></header>
-<nav aria-label="Ansicht"><button id="v-day" aria-pressed="true">Ausgabe</button><button id="v-star" aria-pressed="false">★ Gemerkt</button><button id="v-done" aria-pressed="false">✓ Erledigt</button></nav>
+<nav aria-label="Ansicht"><button id="v-swipe" aria-pressed="true">Swipen</button><button id="v-day" aria-pressed="false">Liste</button><button id="v-star" aria-pressed="false">★ Gemerkt</button><button id="v-done" aria-pressed="false">✓ Erledigt</button></nav>
 <div id="out"><p>Ausgabe wird geladen …</p></div>
 </main>
 <script>
@@ -40,7 +46,8 @@ const get=async p=>{const r=await fetch(p,{cache:'no-store'});if(!r.ok)throw new
 // marks live in this browser only: url -> {item, done, star} (times in ms)
 const KEY='ki-radar-marks',KEEP=2*864e5;
 let marks={};try{marks=JSON.parse(localStorage.getItem(KEY))||{}}catch{}
-let view='day',edition=null;
+let view='swipe',edition=null,history_=[];
+const SECTIONS=[['top','Die fünf wichtigsten'],['early','Früh dran'],['rumors','Unbestätigt',true],['notes','Kurz notiert']];
 function toggle(it,warn,what){
   const m=marks[it.url]||{item:it,warn:!!warn};
   m[what]=m[what]?0:Date.now();
@@ -63,21 +70,74 @@ function card(it,warn){
   a.append(row);if(m.done)a.classList.add('done');
   return a;
 }
+function mark(it,warn,what){
+  if(!marks[it.url]?.[what])toggle(it,warn,what);else render();
+}
+function swipeCard(it,warn){
+  const a=card(it,warn);a.querySelector('.actions').remove();a.classList.add('swipe');
+  const stamp=el('span','','stamp');stamp.setAttribute('aria-hidden','true');a.append(stamp);
+  let x0=null,dx=0;
+  const reset=()=>{x0=null;dx=0;a.classList.add('back');a.style.transform='';stamp.style.opacity=0};
+  a.onpointerdown=e=>{if(!e.target.closest('a')&&e.button===0){x0=e.clientX;a.classList.remove('back')}};
+  a.onpointermove=e=>{
+    if(x0===null)return;dx=e.clientX-x0;
+    if(Math.abs(dx)<8)return;
+    a.setPointerCapture(e.pointerId);
+    a.style.transform=`translateX(${dx}px) rotate(${dx/25}deg)`;
+    stamp.textContent=dx>0?'★ Nochmal':'✓ Weg';stamp.style.opacity=Math.min(Math.abs(dx)/90,1);
+  };
+  a.onpointerup=()=>{if(x0===null)return;Math.abs(dx)>90?decide(it,warn,dx>0?'star':'done'):reset()};
+  a.onpointercancel=reset;
+  return a;
+}
+function decide(it,warn,what){
+  const a=out.querySelector('.swipe');if(!a||a.dataset.gone)return;a.dataset.gone=1;
+  a.classList.remove('back');a.classList.add('fly');
+  a.style.transform=`translateX(${what==='star'?120:-120}%) rotate(${what==='star'?12:-12}deg)`;a.style.opacity=0;
+  setTimeout(()=>{history_.push([it,warn,what]);mark(it,warn,what)},200);
+}
+function undo(){const last=history_.pop();if(last){const [it,warn,what]=last;marks[it.url]?.[what]?toggle(it,warn,what):render()}}
+function button(text,fn){const b=el('button',text);b.type='button';b.onclick=fn;return b}
+function deck(){
+  const all=SECTIONS.flatMap(([key,,warn])=>(edition[key]||[]).map(i=>[i,warn]));
+  const open=all.filter(([i])=>!marks[i.url]?.done&&!marks[i.url]?.star);
+  const row=el('div','','big');
+  if(open.length){
+    const [it,warn]=open[0];
+    out.append(el('p',`Noch ${open.length} von ${all.length}. Links: weg. Rechts: nochmal sehen.`,'meta'),swipeCard(it,warn));
+    row.append(button('← Weg',()=>decide(it,warn,'done')),button('★ Nochmal →',()=>decide(it,warn,'star')));
+  }
+  if(history_.length)row.append(button('↶ Zurück',undo));
+  out.append(row);
+  if(!open.length){
+    const list=Object.values(marks).filter(m=>m.star).sort((a,b)=>b.star-a.star);
+    out.append(el('h2','Das willst du nochmal sehen'));
+    if(!list.length)out.append(el('p','Du hast alles durch und nichts gemerkt.'));
+    list.forEach(m=>out.append(card(m.item,m.warn)));
+  }
+}
+addEventListener('keydown',e=>{
+  if(view!=='swipe'||e.target.tagName==='SELECT'||e.repeat)return;
+  const b=out.querySelectorAll('.big button');
+  if(out.querySelector('.swipe')&&(e.key==='ArrowLeft'||e.key==='ArrowRight'))b[e.key==='ArrowLeft'?0:1].click();
+});
 function render(){
   const y=scrollY;out.replaceChildren();out.style.cssText='display:flex;flex-direction:column;gap:16px';
-  for(const v of ['day','star','done'])document.getElementById('v-'+v).setAttribute('aria-pressed',v===view);
-  day.hidden=view!=='day';
+  for(const v of ['swipe','day','star','done'])document.getElementById('v-'+v).setAttribute('aria-pressed',v===view);
+  day.hidden=view==='star'||view==='done';
   const section=(name,list)=>{if(list.length){out.append(el('h2',name));list.forEach(([i,w])=>out.append(card(i,w)))}};
-  if(view!=='day'){
+  if(view==='star'||view==='done'){
     const list=Object.values(marks).filter(m=>m[view]).sort((a,b)=>b[view]-a[view]).map(m=>[m.item,m.warn]);
     section(view==='star'?'Gemerkt':'Erledigt',list);
     if(!list.length)out.append(el('p',view==='star'?'Noch nichts gemerkt.':'Noch nichts abgehakt.'));
+  }else if(view==='swipe'&&edition){
+    deck();
   }else if(edition){
     const e=edition,shown=new Set();
     // checked items leave the edition after two days
     const visible=i=>!(marks[i.url]?.done&&Date.now()-marks[i.url].done>=KEEP);
     if(e.intro)out.append(el('p',e.intro));
-    for(const [key,name,warn] of [['top','Die fünf wichtigsten'],['early','Früh dran'],['rumors','Unbestätigt',true],['notes','Kurz notiert']]){
+    for(const [key,name,warn] of SECTIONS){
       const list=(e[key]||[]).filter(visible);list.forEach(i=>shown.add(i.url));
       section(name,list.map(i=>[i,warn]));
     }
@@ -87,9 +147,9 @@ function render(){
   }
   scrollTo(0,y);
 }
-for(const v of ['day','star','done'])document.getElementById('v-'+v).onclick=()=>{view=v;render()};
+for(const v of ['swipe','day','star','done'])document.getElementById('v-'+v).onclick=()=>{view=v;render()};
 async function show(d){
-  try{edition=await get('data/'+d+'.json');render()}
+  try{edition=await get('data/'+d+'.json');history_=[];render()}
   catch{out.replaceChildren(el('p','Diese Ausgabe ließ sich nicht laden. Bitte die Seite neu laden.'))}
 }
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
