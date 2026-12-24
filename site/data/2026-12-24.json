@@ -1,0 +1,137 @@
+{
+ "date": "2026-12-24",
+ "intro": "Heute: eine komplett geborgene Rakete, eine ernste Linux-Lücke und Teslas Fahrassistent in Deutschland. Wo nur eine Überschrift oder ein Anriss vorlag, steht das dabei.",
+ "failed": [],
+ "top": [
+  {
+   "category": "Engineering",
+   "source": "Ars Technica",
+   "title": "Starship: erstmals beide Raketenstufen geborgen",
+   "what": "SpaceX hat beim 16. Testflug sowohl den Booster als auch das Schiff mit den Greifarmen des Startturms aufgefangen. Das Schiff war 22,5 Stunden unterwegs und setzte 24 Starlink-Satelliten aus.",
+   "why": "Laut Bericht wurde noch nie eine Orbitalrakete vollständig geborgen. Das könnte Starts deutlich billiger machen; ein erneuter Flug derselben Stufen ist bisher nur angekündigt.",
+   "url": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/"
+  },
+  {
+   "category": "Software",
+   "source": "Ars Technica",
+   "title": "Dirty Wrap: Linux-Lücke verschafft Root-Rechte",
+   "what": "Ein Fehler im Linux-Kernel von 2018 (CVE-2026-145930) macht aus einem normalen Benutzerkonto in Sekunden ein Administratorkonto. Der Angreifer muss bereits Code auf dem Rechner ausführen können; aus der Ferne allein klappt es nicht.",
+   "why": "Der Angriffscode ist öffentlich. Korrekturen gibt es, doch viele Ubuntu-Systeme waren laut Bericht noch angreifbar: Updates prüfen. Gefunden wurde der Fehler mit Hilfe von Sprachmodellen.",
+   "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/"
+  },
+  {
+   "category": "Robotik",
+   "source": "Interesting Engineering",
+   "title": "Deutschland erlaubt Teslas Fahrassistenten",
+   "what": "Der Bund erkennt die niederländische Zulassung für „Tesla Assisted Driving“ an, das Update wird zunächst an neuere Fahrzeuge verteilt. Es gelten Auflagen, etwa höchstens 10 % über dem Tempolimit und eine strengere Überwachung des Fahrers.",
+   "why": "Das System kommt damit auf deutsche Straßen. Es bleibt ein Assistent: Laut Zulassungsbehörde fährt das Auto nicht selbstständig.",
+   "url": "https://interestingengineering.com/transportation/germany-opens-roads-to-teslas-assisted-driving-after-months-of-regulatory-hurdles"
+  },
+  {
+   "category": "KI",
+   "source": "Google DeepMind",
+   "title": "Ein Wächter prüft KI-Agenten vor jeder Aktion",
+   "what": "DeepMind stellt ein System vor, das Aktionen von KI-Agenten prüft, bevor sie ausgeführt werden. Feste Regeln entscheiden das meiste, KI hilft nur gezielt. In eigenen Tests kamen Angriffe viermal seltener durch als bei einer reinen KI-Überwachung.",
+   "why": "Agenten lassen sich durch versteckte Anweisungen in Webseiten oder Dateien austricksen. Laut Google laufen intern fast 99 % der Aktionen ohne Unterbrechung weiter. Die Zahlen veröffentlicht der Anbieter selbst.",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+  },
+  {
+   "category": "Energie",
+   "source": "pv magazine",
+   "title": "Italien vergibt über 5 GW Solar- und Windleistung",
+   "what": "In der ersten Runde des neuen Fördermodells FerX gingen rund 3,65 GW an Solar- und 1,42 GW an Windprojekte. Im Schnitt lag der Preis bei 61,39 € pro MWh für normale Solaranlagen und bei 84,80 € für Wind.",
+   "why": "Solarprojekte, die Vorgaben des europäischen Netto-Null-Industrie-Gesetzes erfüllen, erhielten im Schnitt rund 10 € pro MWh mehr. Das zeigt, was diese Vorgaben kosten können.",
+   "url": "https://www.pv-magazine.com/2026/12/23/italy-awards-5-gw-of-solar-and-wind-capacity-in-ferx-auction/"
+  }
+ ],
+ "early": [
+  {
+   "category": "Robotik",
+   "source": "arXiv",
+   "title": "MimicNow: Humanoide lernen Bewegungen in 15 Minuten",
+   "what": "Ungeprüfter Vorabdruck: Auf einer einzelnen RTX 5090 lernt ein simulierter Roboter, alle 129.514 Bewegungen einer Sammlung ohne Fehlschlag nachzumachen. Auf einem echten Unitree G1 wurden nur einige Bewegungen gezeigt.",
+   "url": "https://arxiv.org/abs/2612.39768v1"
+  },
+  {
+   "category": "Elektrotechnik",
+   "source": "arXiv",
+   "title": "Schwankende KI-Rechenzentren belasten Generatoren",
+   "what": "Beim KI-Training schwankt der Strombedarf im Takt, das kann Generatorwellen ermüden. Der ungeprüfte Vorabdruck schlägt eine Kennzahl vor, mit der Netzbetreiber die am stärksten betroffenen Maschinen finden. Getestet wurde in Simulationen.",
+   "url": "https://arxiv.org/abs/2612.39663v1"
+  },
+  {
+   "category": "Robotik",
+   "source": "arXiv",
+   "title": "PrintTac: Tastsinn für Roboter unter 35 Dollar",
+   "what": "Eine Fingerkuppe aus dem 3D-Drucker misst Berührungen mit Magneten und einer fertigen Sensorplatine. Der Zusammenbau soll fünf Minuten dauern, Code und Anleitung sind laut Autoren verfügbar. Ungeprüfter Vorabdruck.",
+   "url": "https://arxiv.org/abs/2612.39576v1"
+  },
+  {
+   "category": "Forschung",
+   "source": "Hacker News · 93 Punkte",
+   "title": "Primfaktorzerlegung mit Spieltheorie verknüpft",
+   "what": "Ein ungeprüfter Vorabdruck will zeigen: Wer Nash-Gleichgewichte schnell berechnen kann, könnte auch große Zahlen schnell zerlegen. Verschlüsselung ist damit nicht geknackt. Der Text stammt laut Seite überwiegend von KI, der Autor gibt an, den Beweis geprüft zu haben.",
+   "url": "https://hexagonmath.org/2612.06298v1"
+  },
+  {
+   "category": "KI",
+   "source": "GitHub · 2.162 Sterne, +475 seit der letzten Messung",
+   "title": "Skyfall: Mac-Steuerung durch lokale KI",
+   "what": "Das Programm liest den Bildschirm und schlägt Klicks vor; das Modell läuft laut Projekt nur auf dem eigenen Mac. Es ist eine frühe Testversion, vor Fehlklicks warnen die Entwickler selbst.",
+   "url": "https://github.com/PycKamil/skyfall"
+  }
+ ],
+ "rumors": [
+  {
+   "category": "KI",
+   "source": "Mastodon (CD AGI)",
+   "title": "Neues aus China: Tencent-Modell und Unitree in der Fabrik",
+   "what": "Ein Nachrichten-Konto meldet, Tencent habe das Modell Hy4.1 flash offen veröffentlicht, und der zweiarmige Unitree G1-D arbeite bei einem Autozulieferer. Nur der kurze Beitrag lag vor, nicht unabhängig bestätigt.",
+   "url": "https://agi.cd/@ainews/117839762409919202"
+  },
+  {
+   "category": "KI",
+   "source": "Reddit / Hacker News",
+   "title": "Sperrt OpenAI das Komponieren mit Codex?",
+   "what": "Ein Forenbeitrag behauptet, Codex dürfe keine Musik mehr per Programmcode erzeugen. Nur die Überschrift lag vor, eine Bestätigung habe ich nicht gesehen.",
+   "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/"
+  }
+ ],
+ "notes": [
+  {
+   "category": "KI",
+   "source": "OpenAI",
+   "title": "KI-Agenten dichten statt nur zu programmieren",
+   "what": "OpenAI berichtet, dass ein Team von Agenten mit einem internen Versuchsmodell bei einer Technikaufgabe Gedichte, Musik und ein Spiel schuf. Ein Mitarbeiter hatte sie nach den ersten Werken darin bestärkt.",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+  },
+  {
+   "category": "Software",
+   "source": "GitHub · 23.642 Sterne",
+   "title": "Lizenz schließt Anthropic aus",
+   "what": "Die MITNC-Lizenz erlaubt allen außer Anthropic die freie Nutzung. Das Projekt begründet das mit angekündigten Einschränkungen für KI-Forschung mit künftigen Opus-Modellen. Hinweis: Anthropic stellt Claude her, das diesen Text schreibt.",
+   "url": "https://github.com/the-shop/mitnc"
+  },
+  {
+   "category": "Robotik",
+   "source": "heise online",
+   "title": "Robotaxis: Tests in Berlin geplant",
+   "what": "Verne will im Frühjahr mit Technik von Pony.ai in Berlin testen und bis Ende 2027 kommerziell fahren. Waymo plant einen fahrerlosen Dienst in München für Ende 2027.",
+   "url": "https://www.heise.de/hintergrund/Berlin-Hamburg-Muenchen-Robotaxi-Plaene-nehmen-Fahrt-auf-11570921.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+  },
+  {
+   "category": "Energie",
+   "source": "Interesting Engineering",
+   "title": "US-Behörde prüft Mikroreaktor schneller",
+   "what": "Die Sicherheitsbewertung für den KRONOS-Reaktor an der Universität von Illinois soll laut Hersteller im Mai statt im September 2027 fertig sein. Eine Genehmigung ist das noch nicht.",
+   "url": "https://interestingengineering.com/energy/nano-nuclear-kronos-microreactor-safety-review"
+  },
+  {
+   "category": "Chips",
+   "source": "EE Times",
+   "title": "Siemens setzt bei Chip-Prüfung auf Breker",
+   "what": "Siemens will mit einem Breker-Deal Prüfwerkzeuge anbieten, die Chiphersteller bisher oft selbst bauen. Nur der Anriss lag vor.",
+   "url": "https://www.eetimes.com/siemens-targets-chipmakers-homegrown-verification-burden-with-breker-deal/"
+  }
+ ]
+}
