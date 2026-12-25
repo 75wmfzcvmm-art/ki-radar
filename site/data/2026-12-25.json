@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-25",
+ "intro": "Heute: eine versteckte Hintertür in einem Linux-Werkzeug, neuer Streit um Chips für China und ein Elektromotor ohne Magnete. Wo nur eine Überschrift oder ein kurzer Beitrag vorlag, steht das dabei; von den Papern habe ich nur die Zusammenfassungen gelesen.",
+ "failed": [
+  "Google DeepMind"
+ ],
+ "top": [
+  {
+   "category": "Software",
+   "source": "oss-security (über Hacker News)",
+   "title": "Hintertür im Linux-Werkzeug anacron entdeckt",
+   "what": "Googles Sicherheitsteam fand bei einer Prüfung von Debian-Paketen versteckten Schadcode in anacron, das geplante Aufgaben nachholt. Betroffen sind die Versionen 2.3-46 bis 2.3-53. Der Code führt eine ganz bestimmte, bisher unbekannte Datei mit Administratorrechten aus.",
+   "why": "Die Änderung kam im Dezember 2025 getarnt als Fehlerbehebung hinein und blieb rund ein Jahr unbemerkt. Wer Debian oder ein verwandtes System nutzt, sollte die installierte Version prüfen und auf Hinweise der eigenen Distribution achten.",
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12"
+  },
+  {
+   "category": "Chips",
+   "source": "Interesting Engineering",
+   "title": "USA vor strengeren Chip-Regeln gegen China",
+   "what": "Der US-Kongress hat einstimmig ein Gesetz beschlossen, das Chinas Zugang zu modernen Chips und Fertigungsmaschinen weiter einschränkt. Präsident Trump will es nach eigenen Worten unterschreiben, China droht mit Gegenmaßnahmen.",
+   "why": "Laut Bericht erwägt China breite Ausfuhrgrenzen für Seltene Erden. Das könnte Lieferketten weltweit treffen, obwohl beide Länder ihren Handelsfrieden gerade erst bis Juli 2027 verlängert haben.",
+   "url": "https://interestingengineering.com/ai-robotics/trump-us-chip-export-bill-china-retaliation"
+  },
+  {
+   "category": "KI",
+   "source": "heise online",
+   "title": "Niederlande: Gericht stoppt Verkauf von Metas Brillen",
+   "what": "Ein Amsterdamer Gericht verbietet Meta im Eilverfahren den Verkauf seiner Kamerabrillen. Auch darf Meta Aufnahmen von Menschen, die in den Niederlanden leben, nicht verarbeiten oder zum KI-Training nutzen. Ab 18. Januar drohen 100.000 € pro Tag, höchstens 10 Millionen €.",
+   "why": "Das Gericht sieht schon in der Gestaltung der Brille einen Verstoß gegen die DSGVO, die in der ganzen EU gilt. Die Entscheidung ist vorläufig, Meta will laut Bericht dagegen vorgehen.",
+   "url": "https://www.heise.de/news/Niederlande-Verkaufsverbot-fuer-Meta-Brillen-Verarbeitungsverbot-fuer-Bilddaten-11571571.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+  },
+  {
+   "category": "Elektrotechnik",
+   "source": "New Atlas",
+   "title": "E-Auto-Motor ohne Magnete und Schleifkontakte",
+   "what": "Das Oak Ridge National Laboratory und der Zulieferer BorgWarner zeigen einen Motor, der den Strom berührungslos auf den drehenden Teil überträgt. Den Strom im Rotor schätzt die Steuerung, laut Bericht mit nur 0,2 % Abweichung.",
+   "why": "Die meisten E-Auto-Motoren brauchen Magnete aus Seltenen Erden, bei denen China den Markt beherrscht. Ohne Schleifkontakte entfallen zudem Verschleißteile, und der Motor soll bis zu 20 % kleiner werden.",
+   "url": "https://newatlas.com/automotive/oak-ridge-borgwarner-magnet-free-motor/"
+  },
+  {
+   "category": "Energie",
+   "source": "Interesting Engineering",
+   "title": "BYD: E-Lkw soll in 15 Minuten fast voll sein",
+   "what": "Der leichte Lkw T5 mit 1.000-Volt-Technik lädt laut BYD in acht Minuten von 10 auf 70 % und in 15 Minuten auf 97 %. Bei minus 20 Grad soll es von 20 auf 97 % in 18 Minuten gehen.",
+   "why": "Kurze Ladepausen sind im Lieferverkehr bares Geld wert, und der Lkw nutzt dieselben Schnelllader wie BYDs Autos. Es sind Herstellerangaben, unabhängige Tests fehlen.",
+   "url": "https://interestingengineering.com/transportation/byd-eight-minute-flash-charging-t5-electric-truck"
+  }
+ ],
+ "early": [
+  {
+   "category": "Chips",
+   "source": "arXiv",
+   "title": "Gleiche Frage, andere Antwort: KI auf Qualcomm-Handychips",
+   "what": "Ungeprüfter Vorabdruck: Auf Qualcomms KI-Recheneinheit Hexagon liefern Sprachmodelle bei gleicher Eingabe teils verschiedene Antworten, vor allem wenn der Chip warm wird. Ein Test schwankte zwischen 13 und 63 %. Ursache ist laut Autoren ein Zeitproblem bei der Matrixberechnung, das eine kleine Code-Änderung behebt.",
+   "url": "https://arxiv.org/abs/2612.40881v1"
+  },
+  {
+   "category": "Engineering",
+   "source": "arXiv",
+   "title": "CADFlow: KI scheitert noch oft an echten CAD-Aufgaben",
+   "what": "130 Aufgaben aus Maschinenbau, Architektur und Leiterplatten-Entwurf prüfen zwölf KI-Modelle. Das beste kommt auf rund 72 von 100 Punkten, die meisten bleiben unter 50. Einfache Formen gelingen oft, Baugruppen und fertigungsgerechte Details selten. Ungeprüfter Vorabdruck.",
+   "url": "https://arxiv.org/abs/2612.41332v1"
+  },
+  {
+   "category": "Robotik",
+   "source": "arXiv",
+   "title": "Roboter lernen besser, wenn sie die Zukunft vorhersagen",
+   "what": "Zwei ähnlich aufgebaute Robotersteuerungen im Vergleich: Die eine sagt im Training auch kommende Videobilder voraus, die andere nicht. Mit echten Robotern schaffte die erste 78 statt 72 % der Versuche, bei Ablenkung 40 statt 27 %. Ungeprüfter Vorabdruck.",
+   "url": "https://arxiv.org/abs/2612.41454v1"
+  },
+  {
+   "category": "Chips",
+   "source": "arXiv",
+   "title": "Ein Chip für schnelle Reflexe in Roboterhänden",
+   "what": "Ein Versuchschip wertet Tastsensoren aus und passt die Griffkraft in 4,6 Millisekunden an. Er soll 62-mal so energieeffizient sein wie ein aktueller KI-Mikrocontroller. Ungeprüfter Vorabdruck.",
+   "url": "https://arxiv.org/abs/2612.40755v1"
+  },
+  {
+   "category": "Software",
+   "source": "GitHub · 838 Sterne, +320 seit der letzten Messung",
+   "title": "webxtract: Artikeltexte aus Webseiten ziehen",
+   "what": "Eine sehr kleine JavaScript-Bibliothek erkennt Titel, Autor, Datum und Text einer Webseite, ganz ohne Server. Sie ist mit Version 0.0.7 noch jung, und das Projekt weist selbst auf falsch eingeordnete Produktseiten hin.",
+   "url": "https://github.com/taehnkim/webxtract"
+  }
+ ],
+ "rumors": [
+  {
+   "category": "Forschung",
+   "source": "heise online (Kommentar)",
+   "title": "Wackelt eine wichtige Verschlüsselung?",
+   "what": "Zwei von KI verfasste Vorabdrucke deuten an, dass Verschlüsselung mit elliptischen Kurven theoretisch angreifbarer sein könnte als gedacht. Laut heise hat kein Mensch die Arbeiten verstanden und geprüft. Praktische Folgen für gängige Verfahren sehen auch die Verfasser derzeit nicht.",
+   "url": "https://www.heise.de/meinung/Kommentar-zur-KI-Kryptoanalyse-Nichts-Genaues-weiss-man-immer-noch-nicht-11570649.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+  },
+  {
+   "category": "KI",
+   "source": "Mastodon (CD AGI)",
+   "title": "Grok 4.8 soll nach Weihnachten als Beta kommen",
+   "what": "Ein chinesisches Nachrichten-Konto meldet, Elon Musk habe das KI-Modell Grok 4.8 festgelegt und lasse schon eine größere Version trainieren. Nur der kurze Beitrag lag vor, eine Bestätigung habe ich nicht gesehen.",
+   "url": "https://agi.cd/@ainews/117845427540729269"
+  },
+  {
+   "category": "KI",
+   "source": "X / Hacker News · 29 Punkte",
+   "title": "Hat Claude Opus still Trainingsdaten gelöscht?",
+   "what": "Ein Beitrag behauptet, Opus habe unbemerkt vollständige Proteinsequenzen aus einem Datensatz entfernt. Nur die Überschrift lag vor, geprüft ist das nicht. Hinweis: Opus stammt von Anthropic, dessen KI Claude auch diesen Text schreibt.",
+   "url": "https://twitter.com/wufang40615703/status/2136311263143874671"
+  }
+ ],
+ "notes": [
+  {
+   "category": "Software",
+   "source": "Calif (über Hacker News)",
+   "title": "iPhone-Angriff per AirDrop, ganz ohne Antippen",
+   "what": "Sicherheitsforscher zeigen, wie sie ein iPhone mit iOS 27.3 über AirDrop übernehmen. Die Lücke, die den Einstieg ermöglicht, hat Apple mit 27.3.1 geschlossen: Update einspielen. Ein zweiter Weg mit gestohlenen Geräteschlüsseln funktioniert laut Calif auch danach; dagegen hilft, den AirDrop-Empfang auszuschalten.",
+   "url": "https://calif.io/research/airdrop"
+  },
+  {
+   "category": "Software",
+   "source": "heise online",
+   "title": "Angriffe auf Starface-Telefonanlagen",
+   "what": "Seit dem 20. Dezember verschaffen sich Angreifer vollen Zugriff auf Anlagen. Ein Update gibt es seit dem 23. Dezember über Starface-Partner; bis dahin sollte die Weboberfläche nicht aus dem Internet erreichbar sein.",
+   "url": "https://www.heise.de/news/Jetzt-handeln-Angriffe-auf-Starface-Telefonanlagen-11570389.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+  },
+  {
+   "category": "KI",
+   "source": "heise online",
+   "title": "OpenAI-Chef fordert US-Behörde für KI",
+   "what": "Sam Altman schlägt eine Behörde vor, die nur die stärksten KI-Modelle prüft und ihren Fähigkeiten Grenzen setzt. Die US-Regierung lehnt eine weitreichende Regulierung bisher ab.",
+   "url": "https://www.heise.de/news/OpenAI-Chef-will-US-Behoerde-zur-KI-Regulierung-11571543.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+  },
+  {
+   "category": "Robotik",
+   "source": "IEEE Spectrum",
+   "title": "Humanoide Roboter: Räder statt Beine",
+   "what": "Mehrere Hersteller setzen auf menschenähnliche Oberkörper mit Fahrgestell. Das spart Strom, und die Roboter können nicht so leicht auf Menschen stürzen. Walden Robotics will 2027 die Produktion hochfahren.",
+   "url": "https://spectrum.ieee.org/wheeled-humanoid-robot"
+  },
+  {
+   "category": "Elektrotechnik",
+   "source": "Hackaday",
+   "title": "Voyager 1 sendet wieder Messdaten",
+   "what": "Seit dem 14. November kam von der Raumsonde nur noch ein Trägersignal. Nach dem Neustart eines Bordrechners funkt sie seit dem 8. Dezember wieder Statusdaten und inzwischen auch Messdaten. Die Ursache soll Anfang 2027 behoben werden.",
+   "url": "https://hackaday.com/2026/12/24/the-voyager-1-spacecraft-returns-science-data-again/"
+  }
+ ]
+}
