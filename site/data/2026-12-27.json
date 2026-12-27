@@ -1,0 +1,148 @@
+{
+ "date": "2026-12-27",
+ "intro": "Heute: erster Strom aus einem riesigen Offshore-Windpark, ein Datenleck bei vielen Online-Shops und längere Speicherverträge. Von den Papern habe ich nur die Zusammenfassungen gelesen.",
+ "failed": [
+  "arXiv cs.CL",
+  "Hacker News",
+  "Semiconductor Engineering"
+ ],
+ "top": [
+  {
+   "category": "Energie",
+   "source": "Electrek",
+   "title": "Hornsea 3 liefert den ersten Strom",
+   "what": "Der Windpark Hornsea 3 in der Nordsee speist erstmals Strom ins britische Netz. Fertig soll er 2,9 Gigawatt leisten und laut Betreiber Ørsted mehr als 3,3 Millionen Haushalte versorgen.",
+   "why": "Gemessen an der Leistung wäre er der größte einzelne Offshore-Windpark der Welt. Der volle Betrieb ist aber erst Ende 2027 oder Anfang 2028 geplant.",
+   "url": "https://electrek.co/2026/12/26/the-worlds-largest-offshore-wind-farm-just-generated-its-first-power/"
+  },
+  {
+   "category": "Software",
+   "source": "heise online",
+   "title": "Datenleck bei Dienstleister trifft IKEA und andere",
+   "what": "Nach unbefugtem Zugriff beim Shop-Dienstleister Yotpo melden IKEA, Flaconi, Patagonia und weitere Händler abgeflossene Kundendaten. Betroffen sind unter anderem Namen, Anschriften, E-Mail-Adressen und Bestellungen, laut den Schreiben keine Zahlungsdaten oder Passwörter.",
+   "why": "Allein IKEA nennt für Belgien und die Schweiz zusammen rund 1,7 Millionen Kunden. Mit solchen Daten lassen sich glaubwürdige Betrugsmails bauen; das ganze Ausmaß ist noch offen.",
+   "url": "https://www.heise.de/news/IKEA-Flaconi-Co-Datenabfluss-bei-Dienstleister-betrifft-Millionen-11571923.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+  },
+  {
+   "category": "Chips",
+   "source": "heise online",
+   "title": "Speicherkrise: Verträge über sieben Jahre",
+   "what": "Laut einem Bericht aus Südkorea, den heise aufgreift, binden Samsung und SK Hynix große Kunden jetzt bis zu sieben Jahre lang an feste Liefermengen. Bestätigt haben die Firmen das dort nicht.",
+   "why": "Wenn viel Produktion langfristig vergeben ist, könnten Arbeitsspeicher und SSDs teuer bleiben. Neue Fabriken könnten allerdings später auch für ein Überangebot sorgen.",
+   "url": "https://www.heise.de/news/Speicherkrise-koennte-durch-noch-laengere-Rahmenvertraege-anhalten-11571909.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+  },
+  {
+   "category": "Maschinenbau",
+   "source": "heise online",
+   "title": "Industrieverband: Produktion sinkt das fünfte Jahr",
+   "what": "Der Industrieverband BDI erwartet für 2026 in Deutschland 1,5 % weniger Industrieproduktion. Es wäre das fünfte Minus in Folge.",
+   "why": "Laut Verband schließen Betriebe und Investitionen wandern ab. Als Chance sieht er KI in Verbindung mit Sensoren und Robotern.",
+   "url": "https://www.heise.de/news/Industrie-Produktion-geht-zurueck-Chancen-durch-KI-11571931.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+  },
+  {
+   "category": "Robotik",
+   "source": "New Atlas",
+   "title": "Winzhubschrauber hebt das Vierfache",
+   "what": "Ein Fluggerät der University of Washington, etwa so schwer wie eine Büroklammer, hebt gut das Vierfache seines Gewichts. Entscheidend war ein kleiner Stabilisator aus Kohlefaser.",
+   "why": "Die Tragkraft könnte künftig für Akku und Elektronik reichen. Noch hängt der Winzling aber an Kabeln und kann weder Höhe halten noch navigieren.",
+   "url": "https://newatlas.com/technology/aviation-trick-helps-coin-copter-lift/"
+  }
+ ],
+ "early": [
+  {
+   "category": "KI",
+   "source": "arXiv",
+   "title": "Zwei harmlose Erweiterungen, zusammen ein Angriff",
+   "what": "KI-Agenten lassen sich um Skills, Speicher und Werkzeuge erweitern. Laut den Autoren kann man zwei davon so ändern, dass jede einzeln die Prüfung besteht, beide zusammen aber eine Sicherheitsgrenze verletzen. In ihrem Test gelang das in 50,8 % der Läufe. Ungeprüfter Vorabdruck.",
+   "url": "https://arxiv.org/abs/2612.41397v1"
+  },
+  {
+   "category": "Robotik",
+   "source": "arXiv",
+   "title": "Humanoider Roboter lernt aus Vorführungen",
+   "what": "Das System YanLing macht aus Sprachbefehlen und menschlichen Vorführungen Bewegungen für den ganzen Roboterkörper. An einem echten Unitree G1 zeigen die Autoren etwa Kühlschrank öffnen und Dose holen. Ungeprüfter Vorabdruck.",
+   "url": "https://arxiv.org/abs/2612.41243v1"
+  },
+  {
+   "category": "Chips",
+   "source": "arXiv",
+   "title": "Sprachmodelle auf Handy- und Auto-Chips",
+   "what": "Die offene Software eTorch-QNN bringt stark komprimierte Modelle auf KI-Einheiten von Qualcomm. Die Autoren messen mehr Tempo als mit dem Herstellerwerkzeug Genie, je nach Aufbau bis zu rund 30 %. Ungeprüfter Vorabdruck.",
+   "url": "https://arxiv.org/abs/2612.40642v1"
+  },
+  {
+   "category": "Software",
+   "source": "GitHub · 2.457 Sterne, +1.827 seit der letzten Messung",
+   "title": "Schlanker Browser für Automaten",
+   "what": "blood-browser ist ein Browser ohne Oberfläche, geschrieben in der Sprache Blood, für Agenten und Testwerkzeuge. Laut Hersteller braucht er viel weniger Speicher als Chromium. Eine Sicherheitsprüfung gab es nicht; ich habe nichts getestet.",
+   "url": "https://github.com/context-dot-dev/blood-browser"
+  },
+  {
+   "category": "Software",
+   "source": "GitHub · 6.995 Sterne, +3.519 seit der letzten Messung",
+   "title": "Smooth: andere Taskleiste für Windows 11",
+   "what": "Das Projekt ersetzt Taskleiste, Startmenü und Fensterwechsler durch ein kleines Programm in Rust. Der Autor nennt die Version selbst früh: Sie lief erst auf einem Windows-Stand und ist nicht signiert. Ich habe nichts getestet.",
+   "url": "https://github.com/fursonek/smooth"
+  },
+  {
+   "category": "Software",
+   "source": "GitHub · 801 Sterne",
+   "title": "PocketNT: Windows-Programme auf Android",
+   "what": "Das Projekt will Windows-Programme für ARM-Prozessoren ohne virtuelle Maschine auf Android ausführen. Es wurde nur auf einem Gerät getestet, viele Programme starten laut Autor noch nicht, und Windows-Schutzgrenzen werden nicht durchgesetzt.",
+   "url": "https://github.com/everettjf/PocketNT"
+  }
+ ],
+ "rumors": [
+  {
+   "category": "Chips",
+   "source": "Mastodon, mit Verweis auf TechRadar",
+   "title": "Gehirnartiger Chip spart 96 % Energie?",
+   "what": "Ein Sprachmodell auf einem gehirnähnlichen Chip von Intel soll 96 % weniger Energie brauchen als Grafikchips. Mir lag nur der kurze Beitrag mit der Überschrift vor, den Artikel konnte ich nicht lesen.",
+   "url": "https://aus.social/@glennn/117857334033496646"
+  },
+  {
+   "category": "Software",
+   "source": "Mastodon, mit Verweis auf ZDNet",
+   "title": "Copilot: Frist für die neue App?",
+   "what": "Microsoft soll verlangen, dass sich Copilot-Nutzer bis 31. Dezember in einer neuen App anmelden. Mir lag nur der Beitrag mit der Überschrift vor; welche Folgen ein Versäumnis hätte, ist offen.",
+   "url": "https://mastodon.social/@daringjesus/117857353893287702"
+  }
+ ],
+ "notes": [
+  {
+   "category": "Engineering",
+   "source": "Interesting Engineering",
+   "title": "Japan erlaubt mehr Fahren ohne Hände",
+   "what": "Ab heute gelten neue Regeln, die freihändiges Fahren auf autobahnähnliche Straßen ausweiten. Teslas Fahrassistent FSD ist damit noch nicht zugelassen.",
+   "url": "https://interestingengineering.com/transportation/tesla-fsd-japan-approval-still-pending"
+  },
+  {
+   "category": "Engineering",
+   "source": "New Atlas",
+   "title": "Pille gegen radioaktive Metalle",
+   "what": "Der Wirkstoff HOPO 14-1 soll Plutonium und Uran aus dem Körper spülen. In einem ersten Test mit 42 Gesunden gab es keine schweren Nebenwirkungen; ob er beim Menschen wirkt, ist noch nicht gezeigt.",
+   "url": "https://newatlas.com/cancer/pill-flush-radioactive-metals-first-trial/"
+  },
+  {
+   "category": "Elektrotechnik",
+   "source": "Hackaday",
+   "title": "Supraleitender Magnet im All",
+   "what": "Zenno Astronautics testet auf einem Satelliten einen gekühlten Supraleiter-Magneten, der die Lage ohne Treibstoff regeln soll. Langzeitdaten stehen noch aus.",
+   "url": "https://hackaday.com/2026/12/26/almighty-magnet-leads-the-field/"
+  },
+  {
+   "category": "Energie",
+   "source": "New Atlas",
+   "title": "Solarfassade soll doppelten Bedarf liefern",
+   "what": "In Taiwan ist ein Gebäude des Stromversorgers Taipower mit 2.270 Solarmodulen fertig. Geplant sind rund eine Million kWh im Jahr; Messwerte gibt es noch nicht.",
+   "url": "https://newatlas.com/architecture/mvrdv-sun-rock-taipower-complete/"
+  },
+  {
+   "category": "Energie",
+   "source": "heise online",
+   "title": "Smart Meter: Daten schwer zu bekommen",
+   "what": "Ein Erfahrungsbericht zeigt, wie ein Haushalt trotz neuem Stromzähler monatelang kaum an seine Verbrauchsdaten kam. Es ist ein Einzelfall, keine Erhebung.",
+   "url": "https://www.heise.de/hintergrund/Missing-Link-Smart-Meter-eingebaut-Daten-gesperrt-Transparenz-Fehlanzeige-11571583.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+  }
+ ]
+}
