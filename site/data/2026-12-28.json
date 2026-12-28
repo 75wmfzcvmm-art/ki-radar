@@ -1,0 +1,140 @@
+{
+ "date": "2026-12-28",
+ "intro": "Heute: Nvidias Hunger nach Chipmaschinen, ein Verlag im Notbetrieb und Chinas Rückkehr zu echten Knöpfen im Auto. Dazu Forschung zu einer viel genutzten Prüfsumme und Neues für KI auf dem eigenen Rechner.",
+ "failed": [
+  "Google DeepMind",
+  "Semiconductor Engineering"
+ ],
+ "top": [
+  {
+   "category": "Chips",
+   "source": "Epoch AI, gefunden über Hacker News",
+   "title": "Nvidia belegt immer mehr Chipmaschinen",
+   "what": "Laut einer Schätzung von Epoch AI brauchten Nvidias KI-Chips 2026 etwa 6 bis 9 % der weltweiten Kapazität an EUV-Maschinen, 2023 war es rund 1 %. Diese Anlagen für feinste Strukturen baut nur ASML.",
+   "why": "Je größer der Anteil wird, desto stärker hängt der KI-Ausbau davon ab, wie schnell ASML liefern kann. Rund 60 % des Zuwachses gehen auf den Spezialspeicher HBM zurück. Ein Teil der Zahlen beruht auf Prognosen.",
+   "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+  },
+  {
+   "category": "Software",
+   "source": "heise online",
+   "title": "Springer Nature seit Heiligabend offline",
+   "what": "Nach einem Sicherheitsvorfall waren Nature.com, Springer Nature Link und das System zum Einreichen von Artikeln auch am 27. Dezember nicht erreichbar. Einige Systeme hat der Verlag selbst vorsorglich abgeschaltet.",
+   "why": "Forschende kommen damit an viele Fachartikel nicht heran. Hinweise auf betroffene Kundendaten gibt es laut Verlag bisher nicht; Ursache und Zeitplan sind offen.",
+   "url": "https://www.heise.de/news/Nature-com-seit-Heiligabend-offline-Verlag-spricht-von-Sicherheitsvorfall-11572219.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+  },
+  {
+   "category": "Engineering",
+   "source": "heise online",
+   "title": "China verlangt fühlbare Knöpfe im Auto",
+   "what": "Eine neue Norm schreibt für wichtige Funktionen wie Blinker und Warnblinker Bedienelemente vor, die man ertasten kann. Für neu zugelassene Modelle gilt das ab Juli 2028, für bereits genehmigte ab Januar 2029.",
+   "why": "Bildschirme können ausfallen oder ablenken, so die Begründung der Behörde. Weil China ein riesiger Automarkt ist, könnte die Regel auch Modelle für andere Länder prägen; das ist meine Einschätzung.",
+   "url": "https://www.heise.de/news/China-setzt-Touchscreens-im-Auto-Grenzen-11572331.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+  },
+  {
+   "category": "Energie",
+   "source": "pv magazine",
+   "title": "Solarpark im Meer versorgt Chemiewerk direkt",
+   "what": "Die chinesische Stadt Tianjin hat einen 720-Megawatt-Solarpark in eingedeichten Küstengewässern genehmigt, dazu einen Speicher mit 800 Megawattstunden. Eine eigene Leitung führt zu einem Chemiewerk, der Bau soll 2027 beginnen.",
+   "why": "Der Strom soll gut ein Drittel des Bedarfs einer Anlage decken, die rund um die Uhr läuft. Solche Direktlieferungen könnten zeigen, wie energiehungrige Industrie an Ökostrom kommt.",
+   "url": "https://www.pv-magazine.com/2026/12/28/chinas-tianjin-approves-720-mw-offshore-solar-project-with-800-mwh-of-storage/"
+  },
+  {
+   "category": "Maschinenbau",
+   "source": "Electrek",
+   "title": "Siemens-Lok fährt mit Strom und Diesel",
+   "what": "Die Vectron X Dual Mode fährt unter der Oberleitung elektrisch und schaltet auf Strecken ohne Leitung auf Diesel um. Der Vermieter ELL hat 30 Stück fest bestellt, mit Option auf 30 weitere; erste Lieferungen sind für 2028 geplant.",
+   "why": "Güterzüge müssten für Nebengleise und Werksanschlüsse nicht mehr die Lok wechseln. Diesel würde nur noch dort verbrannt, wo die Leitung fehlt.",
+   "url": "https://electrek.co/2026/12/27/electric-when-it-can-be-diesel-when-it-must-be-siemens-big-hybrid-locomotive/"
+  }
+ ],
+ "early": [
+  {
+   "category": "Software",
+   "source": "IACR ePrint, über Hacker News · 596 Punkte",
+   "title": "SHA-512: Angriff kommt zwei Schritte weiter",
+   "what": "SHA-512 berechnet Prüfsummen für Daten. Forschende zeigen erstmals praktisch zwei Eingaben mit gleicher Prüfsumme für verkürzte Fassungen mit 37 und 38 Schritten. Das vollständige Verfahren hat 80 Schritte und ist damit nicht gebrochen. Vorabdruck; ich habe nur die Zusammenfassung gelesen.",
+   "url": "https://eprint.iacr.org/2026/3595"
+  },
+  {
+   "category": "KI",
+   "source": "arXiv, über Hacker News · 80 Punkte",
+   "title": "Mathe-Beweise als Trainingsstoff für KI",
+   "what": "Aus einer großen Sammlung computergeprüfter Beweise, laut den Autoren zur Riemannschen Vermutung, entstanden 8.058 Lernbeispiele. Das offene Modell Qwen3.8-27B löste danach in einem Test 70 statt 39 % der Aufgaben, bei je vier Versuchen. Ungeprüfter Vorabdruck; ich habe nur die Zusammenfassung gelesen.",
+   "url": "https://arxiv.org/abs/2612.32252"
+  },
+  {
+   "category": "KI",
+   "source": "Runtime Notes, über Hacker News · 54 Punkte",
+   "title": "510-GB-Modell auf einem einzelnen Kleinrechner",
+   "what": "Ein Entwickler bringt DeepSeek-V4.1-Flash auf einem Nvidia GB10 mit 128 GB Speicher auf rund 37 statt 12 Token pro Sekunde. Den größten Schub brachte stärkeres Komprimieren, das in seinen Tests etwas Qualität kostet. Es sind Messungen eines Einzelnen.",
+   "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/"
+  },
+  {
+   "category": "KI",
+   "source": "GitHub · 992 Sterne, +123 seit der letzten Messung",
+   "title": "inferrax: große Modelle auf dem Mac",
+   "what": "Die offene Software in Rust soll ein Modell mit 95 Milliarden Parametern in rund 23 GB Arbeitsspeicher ausführen. Alle Messwerte stammen vom Autor selbst, vor allem von einem M5 Max; ältere Macs sind noch weniger erprobt. Ich habe nichts getestet.",
+   "url": "https://github.com/erfanzar/inferrax"
+  },
+  {
+   "category": "Software",
+   "source": "Hacker News · 404 Punkte",
+   "title": "Linux auf dem M4 Max wird sparsamer",
+   "what": "Ein Bastelprojekt meldet für ein MacBook Pro mit M4 Max deutlich weniger Verbrauch unter Linux, etwa 3,2 statt 8,8 Watt bei Video. Gemessen wurde an einem Gerät mit sehr dunklem Bildschirm, und viele der Änderungen sind noch nicht offiziell übernommen.",
+   "url": "https://axxzywastaken.github.io/aurora-feed/"
+  }
+ ],
+ "rumors": [
+  {
+   "category": "KI",
+   "source": "Mastodon, mit Verweis auf Pandaily",
+   "title": "China: Aus für eigene Agenten-Plattformen?",
+   "what": "Baidu, Tencent und Alibaba sollen eigenständige Plattformen für KI-Agenten einstellen und die Funktionen in Büro- und Cloud-Produkte verlegen. Mir lag nur der Beitrag vor, den verlinkten Artikel habe ich nicht geprüft.",
+   "url": "https://universeodon.com/@china/117862775441034602"
+  },
+  {
+   "category": "KI",
+   "source": "Mastodon",
+   "title": "Kommt heute Gemini Neon 2?",
+   "what": "Ein Beitrag greift die Erwartung auf, dass Google heute ein Modell namens Gemini Neon 2 vorstellt, und zweifelt selbst daran. Eine Quelle nennt er nicht.",
+   "url": "https://flipboard.social/@itskamrankhan/117862761382821267"
+  }
+ ],
+ "notes": [
+  {
+   "category": "Energie",
+   "source": "New Atlas",
+   "title": "Batterie ohne Lithium hält länger",
+   "what": "Ein Team der UMass Amherst ersetzt Metall in der Elektrode durch zwei Kunststoffe. Der Prototyp einer Chlorid-Ionen-Batterie hielt damit laut Bericht fünfmal so viele Ladezyklen durch; marktreif ist die Technik noch lange nicht.",
+   "url": "https://newatlas.com/energy/new-electrodes-halide-ion-batteries/"
+  },
+  {
+   "category": "Chips",
+   "source": "IEEE Spectrum",
+   "title": "Analoge Chips für Sprachmodelle",
+   "what": "Mythic AI will 2027 den Chip Vanguard herausbringen, der analog direkt im Speicher rechnet. Das soll viel Strom sparen; bisher scheiterte der Ansatz bei großen Modellen an der Genauigkeit.",
+   "url": "https://spectrum.ieee.org/analog-ai-chips"
+  },
+  {
+   "category": "Robotik",
+   "source": "Interesting Engineering",
+   "title": "Roboter schlägt Profi im Airhockey",
+   "what": "Ein Hobby-Ingenieur hat in etwa acht Monaten einen Airhockey-Roboter mit Seilzügen und Infrarotkamera gebaut. Laut seinem Video gewann er 7:0 gegen einen Profi; unabhängig geprüft ist das nicht.",
+   "url": "https://interestingengineering.com/ai-robotics/air-hockey-robot-unbeatable-against-professionals"
+  },
+  {
+   "category": "Energie",
+   "source": "Electrek",
+   "title": "BYD: 3.000 Schnellladestationen an Autobahnen",
+   "what": "Die neueste steht im kalten Nordosten Chinas. In einem Test von BYD luden vier bei minus 30 Grad abgestellte Autos in 12 Minuten von 20 auf 97 %. 2027 sollen 3.000 Stationen dazukommen.",
+   "url": "https://electrek.co/2026/12/27/byd-is-bringing-1500-kw-flash-charging-to-chinas-coldest-highways/"
+  },
+  {
+   "category": "Software",
+   "source": "heise online",
+   "title": "Gruppenchats: gleiche Nachricht, anderer Inhalt",
+   "what": "Auf dem Kongress 40C3 zeigten Forscher, dass ein böswilliges Mitglied anderen in verschlüsselten Gruppen verschiedene Fassungen derselben Nachricht schicken kann. Das Problem ist in der Fachwelt seit Jahren bekannt.",
+   "url": "https://www.heise.de/news/40C3-Warum-verschluesselte-Gruppenchats-truegerische-Sicherheit-bieten-11572173.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+  }
+ ]
+}
