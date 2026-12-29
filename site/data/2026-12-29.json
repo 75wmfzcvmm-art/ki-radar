@@ -66,7 +66,7 @@
    "category": "KI",
    "source": "arXiv (ungeprüfter Vorabdruck)",
    "title": "Kompakte Suchvektoren verdrehen Verneinungen",
-   "what": "Werden die Zahlenvektoren für die Textsuche stark verkleinert, bleiben übliche Testwerte fast gleich. Bei Ja-oder-Nein-Feinheiten kippte mit Ein-Bit-Codes aber rund 30 % der Entscheidungen. Ein Nachsortieren mit genaueren Werten behebt laut Autoren den größten Teil.",
+   "what": "Werden die Zahlenvektoren für die Textsuche stark verkleinert, bleiben übliche Testwerte fast gleich. Bei Verneinungen kippten mit Ein-Bit-Codes aber rund 30 % der Entscheidungen. Ein Nachsortieren mit genaueren Werten behebt laut Autoren den größten Teil.",
    "url": "https://arxiv.org/abs/2612.43014v1"
   },
   {
