@@ -1,0 +1,140 @@
+{
+ "date": "2026-12-29",
+ "intro": "Heute viel Sicherheit: ein Einbruch bei Ansible und ein beendeter Gerätetest in Claude Desktop. Außerdem Spaniens Netzengpässe, eine langlebige Natrium-Zelle und KI beim Platinenentwurf.",
+ "failed": [
+  "GitHub",
+  "Google DeepMind"
+ ],
+ "top": [
+  {
+   "category": "Software",
+   "source": "Lava, über Hacker News · 521 Punkte",
+   "title": "Einbruch in Paketverzeichnis von Ansible",
+   "what": "Ansible Galaxy, das offizielle Verzeichnis für Automatisierungs-Bausteine, hatte einen bestätigten Sicherheitsvorfall. Die Sicherheitsfirma Lava schreibt, ein Angreifer habe am 7. Dezember eine bis dahin unbekannte Lücke ausgenutzt; der Dienst sei seit der Meldung offline.",
+   "why": "Mit Ansible werden viele Server eingerichtet. Lava rät, seit dem 7. Dezember geladene Pakete anhand ihrer Prüfsummen zu kontrollieren. Die Details stammen von der Firma, die auch ein eigenes Prüfwerkzeug bewirbt.",
+   "url": "https://lava.security/blog/ansible-galaxy-compromise"
+  },
+  {
+   "category": "Software",
+   "source": "Anthropic-Hilfeseite, über Hacker News · 297 Punkte",
+   "title": "Claude Desktop: verdeckter Gerätetest beendet",
+   "what": "Anthropic erklärt, vom 15. bis 27. Dezember bei unter 10 % der Privatkonten Gerätemerkmale erhoben zu haben, um Massenkonten und weiterverkauften Zugang zu erkennen. Chats und Dokumente seien nicht gelesen worden. Der Test ist laut Firma beendet, die Daten werden gelöscht.",
+   "why": "Ein Programm fragte ohne sichtbaren Hinweis unter anderem Hardware, Verschlüsselung und Virenschutz ab. Laut Anthropic gibt es neue Versionen; die iPhone- und Android-Apps hatten ähnlichen Code, der nun abgeschaltet sei.",
+   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+  },
+  {
+   "category": "Energie",
+   "source": "pv magazine",
+   "title": "Spanien regelt viel mehr Solarstrom ab",
+   "what": "Von Januar bis August 2026 gingen wegen Netzengpässen 3,47 Terawattstunden Solarstrom verloren, 130 % mehr als ein Jahr zuvor. Besonders betroffen sind die Regionen um Badajoz und Sevilla.",
+   "why": "Solaranlagen wachsen schneller, als das Netz den Strom abtransportieren kann. Das kostet die Betreiber Einnahmen und zeigt, wie wichtig Leitungen und Speicher werden.",
+   "url": "https://www.pv-magazine.com/2026/12/28/solar-curtailment-in-spain-jumps-130-as-grid-congestion-shifts-south/"
+  },
+  {
+   "category": "Energie",
+   "source": "Interesting Engineering",
+   "title": "Große Natrium-Zelle hält 3.333 Ladezyklen",
+   "what": "Forschende aus China berichten von einer neuen Elektrolytmischung. Eine 270-Amperestunden-Zelle behielt damit nach 3.333 Zyklen 89,2 % ihrer Kapazität, bei 168 Wattstunden pro Kilogramm.",
+   "why": "Natrium ist viel häufiger als Lithium. Lange Haltbarkeit in großen Zellen wäre für Stromspeicher wichtig. Es sind Forschungsergebnisse, noch kein Produkt.",
+   "url": "https://interestingengineering.com/energy/270ah-sodium-ion-battery-89-percent-capacity-3333-cycles"
+  },
+  {
+   "category": "Chips",
+   "source": "IEEE Spectrum",
+   "title": "Hirnähnliche Chips sollen in Alltagsgeräte",
+   "what": "Für 2027 planen Firmen Produkte mit neuromorphen Chips, etwa einen Babymonitor, einen Rauchmelder mit Radar und eine Brille, die Hirnströme misst. Teils laufen noch Erprobungen.",
+   "why": "Solche Chips arbeiten ähnlich wie Nervenzellen und sollen sehr wenig Strom brauchen. Die versprochenen Einsparungen sind laut Artikel noch nicht gründlich verglichen; große Grafikchips ersetzen sie nicht.",
+   "url": "https://spectrum.ieee.org/neuromorphic-gadgets"
+  }
+ ],
+ "early": [
+  {
+   "category": "Elektrotechnik",
+   "source": "arXiv (ungeprüfter Vorabdruck)",
+   "title": "Kann KI funktionierende Platinen entwerfen?",
+   "what": "Vier KI-Agenten bekamen je 100 Aufgaben zum Entwurf von Leiterplatten und bestanden 74, 70, 56 und 25. Oft teilten die eigenen Tests der Agenten denselben Denkfehler wie der Entwurf und meldeten deshalb Erfolg.",
+   "url": "https://arxiv.org/abs/2612.43456v1"
+  },
+  {
+   "category": "KI",
+   "source": "arXiv (ungeprüfter Vorabdruck)",
+   "title": "Schutzfilter in Sprachmodellen lassen sich blenden",
+   "what": "Manche Filter lesen die inneren Zustände eines Modells, um heikle Anfragen zu erkennen. Laut den Autoren kann eine Anfrage beeinflussen, welche Stellen der Filter betrachtet; im getesteten System schlug dann kein Filter mehr an. Anders gebaute Systeme seien nicht betroffen.",
+   "url": "https://arxiv.org/abs/2612.43448v1"
+  },
+  {
+   "category": "KI",
+   "source": "arXiv (ungeprüfter Vorabdruck)",
+   "title": "Kompakte Suchvektoren verdrehen Verneinungen",
+   "what": "Werden die Zahlenvektoren für die Textsuche stark verkleinert, bleiben übliche Testwerte fast gleich. Bei Ja-oder-Nein-Feinheiten kippte mit Ein-Bit-Codes aber rund 30 % der Entscheidungen. Ein Nachsortieren mit genaueren Werten behebt laut Autoren den größten Teil.",
+   "url": "https://arxiv.org/abs/2612.43014v1"
+  },
+  {
+   "category": "Robotik",
+   "source": "arXiv (ungeprüfter Vorabdruck)",
+   "title": "Gelenkmotoren für Humanoide per Simulation wählen",
+   "what": "Die Forschenden messen in der Simulation, wie oft ein Motor an seiner Kraftgrenze läuft. Entwürfe mit ähnlicher Gesamtleistung unterschieden sich am Fußgelenk bis zum 3,5-Fachen. Das gilt nur für die getesteten Aufgaben und Steuerungen.",
+   "url": "https://arxiv.org/abs/2612.43538v1"
+  },
+  {
+   "category": "Maschinenbau",
+   "source": "Hackaday",
+   "title": "Offener 3D-Drucker für Metall",
+   "what": "Ein Team stellt eine offene Maschine vor, die Metallpulver mit dem Laser verschmilzt, in einer Kammer mit Stickstoff. Erprobt ist sie vor allem mit Edelstahl; laut Artikel ist es noch ein Prototyp.",
+   "url": "https://hackaday.com/2026/12/28/open-source-laser-powder-bed-fusion-machine/"
+  }
+ ],
+ "rumors": [
+  {
+   "category": "KI",
+   "source": "Beitrag auf X, über Hacker News · 1951 Punkte",
+   "title": "Vorwurf gegen Anthropic wegen Forschungsarbeit",
+   "what": "Ein sehr viel beachteter Beitrag fragt, ob Anthropic Arbeit von Forschenden übernimmt und deren Konten sperrt. Mir lag nur die Überschrift vor; belegt oder bestätigt ist damit nichts.",
+   "url": "https://twitter.com/centendwiz/status/2137249654743941211"
+  },
+  {
+   "category": "KI",
+   "source": "Mastodon (Nachrichtenticker)",
+   "title": "Grok 4.8 offenbar noch nicht öffentlich",
+   "what": "Laut einem chinesischsprachigen Ticker sagt Elon Musk, Grok 4.8 werde erst intern getestet und erscheine noch nicht. Eine Originalquelle habe ich nicht geprüft.",
+   "url": "https://agi.cd/@ainews/117868070494574078"
+  }
+ ],
+ "notes": [
+  {
+   "category": "Elektrotechnik",
+   "source": "heise online",
+   "title": "Starlink-Schüssel aus dem lokalen Netz geknackt",
+   "what": "Auf dem Kongress 40C3 zeigten zwei Forscher, wie sie vom lokalen Netz aus volle Kontrolle über das Empfangsgerät erlangen. Laut ihnen hat SpaceX die Lücke schon im März 2026 geschlossen.",
+   "url": "https://www.heise.de/news/40C3-Erfolgreicher-Root-Zugriff-auf-Starlink-Nutzerterminal-demonstriert-11572662.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+  },
+  {
+   "category": "Software",
+   "source": "heise online",
+   "title": "Fremdzugriff auf Arbeitsumgebungen bei Mistral",
+   "what": "Die KI-Firma bestätigt, dass Unbefugte auf abgeschottete Umgebungen ihrer Vibe-Dienste zugriffen, die am 3. und 4. November angelegt wurden. Betroffene sollen Zugangsschlüssel austauschen; was kopiert wurde, ist offen.",
+   "url": "https://www.heise.de/news/Mistral-bestaetigt-Cyberangriff-auf-isolierte-Cloud-Umgebungen-von-Vibe-11572604.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+  },
+  {
+   "category": "Software",
+   "source": "LWN-Mailingliste, über Hacker News · 715 Punkte",
+   "title": "Linux-Handbuchseiten: Pflege pausiert",
+   "what": "Der Betreuer der Linux-man-pages und des Pakets shadow legt die Arbeit vorübergehend und auf unbestimmte Zeit nieder, weil die Finanzierung nicht mehr reicht. Er sucht Sponsoren.",
+   "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/"
+  },
+  {
+   "category": "Robotik",
+   "source": "New Atlas",
+   "title": "Roboter findet seinen Standort ohne GPS",
+   "what": "Ein System vom MIT vergleicht Luftbilder mit dem, was der Roboter um sich sieht, etwa Bäume und Wegkanten. Auf rund 20 km Fahrt lag der mittlere Fehler bei 2,5 m. In kahlem Gelände könnte es Probleme geben.",
+   "url": "https://newatlas.com/robotics/meridian-gps-free-navigation-system-robots/"
+  },
+  {
+   "category": "Energie",
+   "source": "Electrek",
+   "title": "Erstes 15-Megawatt-Windrad vor Schottland am Netz",
+   "what": "Im Windpark Inch Cape liefert die erste von 72 Turbinen Strom. Der volle Betrieb mit gut 1 Gigawatt wird für Ende 2027 erwartet.",
+   "url": "https://electrek.co/2026/12/28/uk-largest-offshore-wind-turbines-just-came-online/"
+  }
+ ]
+}
